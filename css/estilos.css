@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f8f8f6;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#6f6f6f;
+}
+
+/* HEADER */
+
+header{
+    width:90%;
+    margin:auto;
+    padding-top:2rem;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nombre-superior{
+    font-size:0.8rem;
+    letter-spacing:0.25rem;
+}
+
+nav a{
+    text-decoration:none;
+    color:#690000;
+    font-size:0.8rem;
+    letter-spacing:0.2rem;
+}
+
+/* MAIN */
+
+main{
+    width:90%;
+    margin:auto;
+}
+
+.contenedor-principal{
+
+    display:grid;
+    grid-template-columns:1fr 2fr;
+
+    gap:5rem;
+
+    margin-top:5rem;
+
+    align-items:center;
+}
+
+.foto img{
+    width:100%;
+    max-width:300px;
+}
+
+/* TEXTO */
+
+.texto{
+    position:relative;
+    padding:2rem;
+}
+
+.texto p{
+    width:80%;
+    margin-bottom:1rem;
+
+    line-height:1.6rem;
+
+    position:relative;
+    z-index:2;
+}
+
+.texto a{
+    color:#690000;
+    text-decoration:none;
+}
+
+/* CURVAS */
+
+.curva{
+
+    position:absolute;
+
+    width:650px;
+    height:260px;
+
+    border:1px solid #888888;
+    border-right:none;
+
+    border-radius:50%;
+
+    left:-100px;
+
+    z-index:1;
+}
+
+.curva1{
+    top:-20px;
+    transform:rotate(-18deg);
+}
+
+.curva2{
+    bottom:-20px;
+    transform:rotate(18deg);
+}
+
+/* NOMBRE */
+
+.nombre-grande{
+
+    margin-top:4rem;
+    margin-bottom:4rem;
+}
+
+.nombre-grande h1{
+
+    font-size:7rem;
+    font-weight:normal;
+
+    color:#760000;
+
+    letter-spacing:-0.2rem;
+}
+
+/* FOOTER */
+
+footer{
+
+    width:90%;
+
+    margin:auto;
+
+    padding-bottom:2rem;
+
+    font-size:0.8rem;
+
+    letter-spacing:0.15rem;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+    header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:1rem;
+    }
+
+    .contenedor-principal{
+
+        grid-template-columns:1fr;
+
+        gap:2rem;
+    }
+
+    .foto img{
+        max-width:100%;
+    }
+
+    .texto{
+        padding:0;
+    }
+
+    .texto p{
+        width:100%;
+    }
+
+    .curva{
+        display:none;
+    }
+
+    .nombre-grande h1{
+        font-size:3rem;
+    }
+
+}
